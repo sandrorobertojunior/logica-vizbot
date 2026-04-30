@@ -1,0 +1,15 @@
+﻿id,pattern,match_type,output_flag,scope,priority,enabled,notes
+1,vizbot,starts_with_or_exact,IsCall,raw_text,1,1,Chamada direta simples
+2,ei vizbot,starts_with_or_exact,IsCall,raw_text,2,1,Vocativo no início
+3,ok vizbot,starts_with_or_exact,IsCall,raw_text,2,1,Não tratar ok como confirmação quando fizer parte do chamado
+4,oi vizbot,starts_with_or_exact,IsCall,raw_text,2,1,Vocativo no início
+5,oie vizbot,starts_with_or_exact,IsCall,raw_text,2,1,Vocativo no início
+6,vizbot,ends_with,IsCall,raw_text,3,1,Exemplo: pode sair vizbot
+7,viz bot,starts_with_or_exact,IsCall,raw_text,2,1,250
+8,visbot,starts_with_or_exact,IsCall,raw_text,2,1,250
+9,bisbot,starts_with_or_exact,IsCall,raw_text,2,1,250
+10,vis bot,starts_with_or_exact,IsCall,raw_text,2,1,250
+11,vis bote,starts_with_or_exact,IsCall,raw_text,2,1,250
+12,vesbot,starts_with_or_exact,IsCall,raw_text,2,1,250
+13,vizibot,starts_with_or_exact,IsCall,raw_text,2,1,250
+14,desbote,starts_with_or_exact,IsCall,raw_text,2,1,Vocativo no início

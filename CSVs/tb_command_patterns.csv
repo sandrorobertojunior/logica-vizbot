@@ -1,0 +1,12 @@
+﻿id,pattern,match_type,output_flag,scope,command_type,priority,enabled
+2,pare,exact,IsCommand,intent_text,control,1,1
+3,repete,exact,IsCommand,intent_text,control,1,1
+4,repita,exact,IsCommand,intent_text,control,1,1
+5,cancela,exact,IsCommand,intent_text,control,1,1
+9,pode sair,contains,IsCommand,intent_text,app,2,1
+10,pode parar,contains,IsCommand,intent_text,control,2,1
+11,pode repetir,contains,IsCommand,intent_text,control,2,1
+12,deixa quieto,contains,IsCommand,intent_text,control,2,1
+13,abrir painel,contains,IsCommand,intent_text,app,2,1
+14,fechar painel,contains,IsCommand,intent_text,app,2,1
+36,ficar inativo,contains,IsCommand,intent_text,control,2,1

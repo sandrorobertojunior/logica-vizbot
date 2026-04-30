@@ -1,0 +1,7 @@
+priority,condition_name,js_expression,action,notes
+1,HasNegation,IsNo,deny_or_block,Negação operacional sempre vence.
+2,HasConfirmation,IsConfirmation,confirm,Confirmação válida desde que não exista negação.
+3,HasValidCommand,IsValidCommand,execute_command,Comando válido exige chamada ao Vizbot.
+4,HasValidQuestion,IsValidQuestion,valid_question,Pergunta válida agora só exige IsQuestion.
+5,OnlyCall,IsOnlyCall,activate_vizbot,Chamada isolada ao Vizbot.
+6,Fallback,true,unknown,Nenhum caso conhecido.

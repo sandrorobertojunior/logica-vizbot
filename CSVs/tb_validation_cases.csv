@@ -1,0 +1,15 @@
+﻿id,group,phrase,expected_action,enabled,notes
+1,core_manual,Vizbot,activate_vizbot,1,Chamada isolada
+2,core_manual,Ok Vizbot,activate_vizbot,1,Ok faz parte da chamada
+3,directed_questions,"Vizbot, qual o nome dessa amostra",valid_question,1,Pergunta direcionada com termo de geologia
+4,directed_questions,"Ok Vizbot, quais minerais aparecem nessa amostra",valid_question,1,Pergunta direcionada com termo de geologia
+5,not_directed_questions,qual o nome dessa amostra,question_not_directed,1,Pergunta sem chamada
+6,commands,pode sair,unknown,1,Comando sem chamada não executa
+7,commands,"Vizbot, para",execute_command,1,Chamada + comando
+8,commands,"Vizbot, pode sair",execute_command,1,Chamada + comando
+9,questions_without_geology,"Vizbot, qual o nome disso",question_without_geology_term,1,"Pergunta com chamada, mas sem termo geológico"
+10,negations,"Vizbot, não explique essa amostra",deny_or_block,1,Negação operacional
+11,mentions,O Vizbot explicou isso antes,ignore_mention,1,"Menção, não chamada"
+12,ambient,"Vizbot, que horas são",ignore_ambient,1,Fala ambiente
+13,confirmations,sim,confirm,1,Confirmação curta
+14,unknown,gosto de morango,unknown,1,Sem padrão

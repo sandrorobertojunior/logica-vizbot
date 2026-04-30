@@ -1,0 +1,18 @@
+﻿id,pattern,match_type,output_flag,scope,priority,enabled,notes
+1,qual,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+2,quais,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+3,como,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+4,onde,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+5,quando,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+6,por que,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+7,porque,starts_with_or_contains,IsQuestion,intent_text,1,1,Pode marcar pergunta causal; revisar se gerar falso positivo
+8,o que,starts_with_or_contains,IsQuestion,intent_text,1,1,Marcador interrogativo
+9,me diz,starts_with_or_contains,IsQuestion,intent_text,2,1,Pedido que funciona como pergunta
+10,me fala,starts_with_or_contains,IsQuestion,intent_text,2,1,Pedido que funciona como pergunta
+11,me conta sobre,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: Vizbot
+12,sabe dizer algo sobre,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: Ei Vizbot
+13,eu queria saber sobre,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: Ok Vizbot
+14,poderia explicar,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: Oi Vizbot
+15,consegue explicar,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: Oie Vizbot
+16,queria entender,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: viz bot
+17,me ajuda a entender,starts_with_or_contains,IsQuestion,intent_text,2,1,Sugerido por falhas expected_action=valid_question; ocorrencias=150; exemplos: bisbot

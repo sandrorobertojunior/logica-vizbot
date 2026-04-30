@@ -1,0 +1,16 @@
+﻿id,pattern,match_type,output_flag,scope,priority,enabled,notes
+1,nao,exact,IsNo,intent_text,1,1,Negação isolada
+2,agora nao,exact,IsNo,intent_text,1,1,Negação isolada
+3,nao precisa,exact,IsNo,intent_text,1,1,Negação curta
+4,talvez depois,exact,IsNo,intent_text,1,1,Negação curta
+5,deixa quieto,exact,IsNo,intent_text,1,1,Negação/cancelamento contextual
+6,de jeito nenhum,exact,IsNo,intent_text,1,1,Negação curta
+7,jamais,exact,IsNo,intent_text,1,1,Negação curta
+8,nunca,exact,IsNo,intent_text,1,1,Negação curta
+9,nao,starts_with,IsNo,intent_text,2,1,Negação operacional no início da intenção
+10,agora nao,starts_with,IsNo,intent_text,2,1,Negação operacional no início da intenção
+11,talvez depois,starts_with,IsNo,intent_text,2,1,Negação/adiamento como prefixo
+12,deixa quieto,starts_with,IsNo,intent_text,2,1,Negação como prefixo
+13,de jeito nenhum,starts_with,IsNo,intent_text,2,1,Negação forte como prefixo
+14,jamais,starts_with,IsNo,intent_text,2,1,Negação forte como prefixo
+15,nunca,starts_with,IsNo,intent_text,2,1,Negação forte como prefixo

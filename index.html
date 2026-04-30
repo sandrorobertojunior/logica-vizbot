@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portalogica Speech-to-Text</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Portalogica Speech-to-Text</h1>
+        <p>
+          Reconhecimento de fala com classificacao baseada nos CSVs salvos no
+          IndexedDB.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="row">
+          <button id="loadCsvBtn">Carregar CSVs no IndexedDB</button>
+          <span id="dbStatus" class="status">DB: nao carregado</span>
+        </div>
+        <p class="hint">
+          Dica: use um servidor local (ex.: <code>python -m http.server</code>)
+          para permitir fetch dos CSVs.
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="row">
+          <button id="startBtn">Iniciar gravacao</button>
+          <button id="stopBtn" disabled>Parar</button>
+          <span id="recStatus" class="status">Mic: parado</span>
+        </div>
+        <label for="transcript">Transcricao</label>
+        <textarea id="transcript" rows="4" placeholder="Fale algo..."></textarea>
+        <div class="row">
+          <button id="classifyBtn">Classificar transcricao</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Resultado</h2>
+        <div id="result" class="result"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

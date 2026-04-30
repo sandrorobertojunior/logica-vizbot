@@ -1,0 +1,10 @@
+﻿id,pattern,match_type,output_flag,scope,priority,enabled,notes
+1,sim,exact,IsYes,intent_text,1,1,Confirmação curta
+2,pode ser,exact,IsYes,intent_text,1,1,Confirmação curta
+3,quero,exact,IsYes,intent_text,1,1,Confirmação curta
+4,continua,exact,IsYes,intent_text,1,1,Confirmação/continuação
+5,certo,exact,IsYes,intent_text,1,1,Confirmação curta
+6,ok,exact,IsYes,intent_text,1,1,Apenas se intent_text for exatamente ok; ok vizbot é chamada
+7,beleza,exact,IsYes,intent_text,1,1,Confirmação curta
+8,aham,exact,IsYes,intent_text,1,1,Confirmação curta
+9,fale,exact,IsYes,intent_text,1,1,Confirmação de continuidade/detalhamento conforme requisito mínimo
