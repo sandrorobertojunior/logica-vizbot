@@ -1,0 +1,20 @@
+Dataset sintético para treino de LinearSVC + TF-IDF
+========================================================================
+Total de frases: 50000
+
+Distribuição por classe:
+- deny_or_block         8334 | HasNegation | IsNo
+- confirm               8334 | HasConfirmation | IsConfirmation
+- execute_command       8333 | HasValidCommand | IsValidCommand
+- valid_question        8333 | HasValidQuestion | IsValidQuestion
+- activate_vizbot       8333 | OnlyCall | IsOnlyCall
+- unknown               8333 | Fallback | true
+
+Distribuição por split:
+- train      39998
+- validation  4998
+- test        5004
+
+Observação:
+50.000 não é divisível exatamente por 6; por isso duas classes têm 8.334 exemplos
+e quatro classes têm 8.333 exemplos.

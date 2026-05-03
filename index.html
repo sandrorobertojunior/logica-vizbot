@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portalogica Speech-to-Text</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Portalogica Speech-to-Text</h1>
+        <p>
+          Reconhecimento de fala com classificacao baseada nos CSVs salvos no
+          IndexedDB.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="row">
+          <button id="loadCsvBtn">Carregar CSVs no IndexedDB</button>
+          <span id="dbStatus" class="status">DB: nao carregado</span>
+        </div>
+        <div class="row">
+          <button id="loadModelBtn">Testar backend</button>
+          <span id="modelStatus" class="status">Backend: desconhecido</span>
+        </div>
+        <div class="row">
+          <button id="metricsBtn">Ver desempenho</button>
+          <span id="metricsStatus" class="status">Metricas: desconhecido</span>
+        </div>
+        <p class="hint">
+          Dica: rode o Flask local e abra a pagina via ele (ex.: <code>python app_flask.py</code>).
+        </p>
+        <p class="hint">
+          Dica: instale <code>psutil</code> para ver RAM/CPU do processo.
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="row">
+          <button id="startBtn">Iniciar gravacao</button>
+          <button id="stopBtn" disabled>Parar</button>
+          <span id="recStatus" class="status">Mic: parado</span>
+        </div>
+        <label for="transcript">Transcricao</label>
+        <textarea id="transcript" rows="4" placeholder="Fale algo..."></textarea>
+        <div class="row">
+          <button id="classifyBtn">Classificar transcricao</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Resultado</h2>
+        <div id="result" class="result"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
